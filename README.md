@@ -1,5 +1,8 @@
 # BlogBundle
 
+> [!NOTE]
+> This project is archived: it is no longer maintained and stays here for reference.
+
 This is the most complete bundle you can find to start creating your blog, 
 actualy this blogBundle is running on Symfony2.3
 
